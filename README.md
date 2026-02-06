@@ -49,10 +49,13 @@
 3. Скриншот страницы, которая открылась при запросе IP-адреса балансировщика.
 
 - vm1
+
 ![vm1](https://github.com/Stvrrow/hw-04-sflt/blob/main/img/img2.png)
 
 - vm0
+
 ![vm0](https://github.com/Stvrrow/hw-04-sflt/blob/main/img/img3.png)
 
 - выполнение команды curl
+
 ![curl](https://github.com/Stvrrow/hw-04-sflt/blob/main/img/img4.png)
